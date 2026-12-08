@@ -1,0 +1,4 @@
+.env
+Summarize Meeting.json
+__pycache__/
+*.pyc
